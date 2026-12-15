@@ -4,4 +4,5 @@ deployment:
     - export DEPLOYPATH=/home/valoyddi/public_html/
     - /bin/cp index.html $DEPLOYPATH
     - /bin/cp -R resources $DEPLOYPATH
+    - /bin/cp -R projects $DEPLOYPATH
     - /bin/cp Terms.html $DEPLOYPATH
