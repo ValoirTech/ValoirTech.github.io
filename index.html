@@ -1,692 +1,1486 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="utf-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>
-        Pierre Telfort | ValoirTech Portfolio
-    </title>
-    <meta content="Pierre Telfort is an iOS and full-stack developer building polished mobile and web products under the ValoirTech brand." name="description"/>
-    <meta content="#f3f4f6" media="(prefers-color-scheme: light)" name="theme-color"/>
-    <meta content="#0b1020" media="(prefers-color-scheme: dark)" name="theme-color"/>
-    <meta content="Pierre Telfort | ValoirTech Portfolio" property="og:title"/>
-    <meta content="A modern portfolio showcasing iOS apps, web projects, technical skills, and product-focused design." property="og:description"/>
-    <meta content="website" property="og:type"/>
-    <meta content="./resources/logo/valoirtech-social-preview.png" property="og:image"/>
-    <meta content="summary_large_image" name="twitter:card"/>
-    <meta content="./resources/logo/valoirtech-social-preview.png" name="twitter:image"/>
-    <link href="https://fonts.googleapis.com" rel="preconnect"/>
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-    <!-- ValoirTech new logo / favicon package -->
-    <link href="./resources/logo/favicon-light-32x32.png" media="(prefers-color-scheme: light)" rel="icon" sizes="32x32" type="image/png"/>
-    <link href="./resources/logo/favicon-dark-32x32.png" media="(prefers-color-scheme: dark)" rel="icon" sizes="32x32" type="image/png"/>
-    <link href="./resources/logo/favicon-light-16x16.png" media="(prefers-color-scheme: light)" rel="icon" sizes="16x16" type="image/png"/>
-    <link href="./resources/logo/favicon-dark-16x16.png" media="(prefers-color-scheme: dark)" rel="icon" sizes="16x16" type="image/png"/>
-    <link href="./resources/logo/favicon.ico" rel="shortcut icon"/>
-    <link href="./resources/logo/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-    <link href="./resources/logo/site.webmanifest" rel="manifest"/>
-    <!--   Stylesheet    -->
-    <link href="./resources/css/style.css" rel="stylesheet"/>
-</head>
-<body>
-<header class="site-header">
-    <div class="container site-nav">
-        <a aria-label="ValoirTech home" class="brand" href="#home">
-            <picture class="brand-logo-frame">
-                <source media="(prefers-color-scheme: light)" srcset="./resources/logo/valoirtech-icon-light-512.png"/>
-                <source media="(prefers-color-scheme: dark)" srcset="./resources/logo/valoirtech-icon-dark-512.png"/>
-                <img alt="ValoirTech icon" class="brand-logo" src="./resources/logo/valoirtech-icon-dark-512.png"/>
-            </picture>
-            <span class="brand-text">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Pierre Telfort | ValoirTech Portfolio
+  </title>
+  <meta content="Pierre Telfort — ValoirTech portfolio featuring mobile, web, desktop and data analytics applications." name="description"/>
+  <meta content="#f3f4f6" media="(prefers-color-scheme: light)" name="theme-color"/>
+  <meta content="#0b1020" media="(prefers-color-scheme: dark)" name="theme-color"/>
+  <meta content="Pierre Telfort | ValoirTech Portfolio" property="og:title"/>
+  <meta content="Explore mobile, web, desktop and data analytics projects by Pierre Telfort." property="og:description"/>
+  <meta content="website" property="og:type"/>
+  <meta content="./resources/logo/valoirtech-social-preview.png" property="og:image"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="./resources/logo/valoirtech-social-preview.png" name="twitter:image"/>
+  <!-- ValoirTech new logo / favicon package -->
+  <link href="./resources/logo/favicon-light-32x32.png" media="(prefers-color-scheme: light)" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="./resources/logo/favicon-dark-32x32.png" media="(prefers-color-scheme: dark)" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="./resources/logo/favicon-light-16x16.png" media="(prefers-color-scheme: light)" rel="icon" sizes="16x16" type="image/png"/>
+  <link href="./resources/logo/favicon-dark-16x16.png" media="(prefers-color-scheme: dark)" rel="icon" sizes="16x16" type="image/png"/>
+  <link href="./resources/logo/favicon.ico" rel="shortcut icon"/>
+  <link href="./resources/logo/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+  <link href="./resources/logo/site.webmanifest" rel="manifest"/>
+  <!--   Stylesheet    -->
+  <link href="./resources/css/style.css" rel="stylesheet"/>
+  <link href="./resources/css/demos.css" rel="stylesheet"/>
+  <link href="./resources/css/standards.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip-link" href="#main-content">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <div class="container site-nav">
+    <a aria-label="ValoirTech home" class="brand" href="#home">
+     <picture class="brand-logo-frame">
+      <source media="(prefers-color-scheme: light)" srcset="./resources/logo/valoirtech-icon-light-512.png"/>
+      <source media="(prefers-color-scheme: dark)" srcset="./resources/logo/valoirtech-icon-dark-512.png"/>
+      <img alt="ValoirTech icon" class="brand-logo" src="./resources/logo/valoirtech-icon-dark-512.png"/>
+     </picture>
+     <span class="brand-text">
       Valoir
       <span>
        Tech
       </span>
      </span>
-        </a>
-        <button aria-controls="navPanel" aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle" id="menuToggle">
+    </a>
+    <button aria-controls="navPanel" aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle" id="menuToggle" type="button">
      <span>
      </span>
-        </button>
-        <div class="nav-panel" id="navPanel">
-            <ul class="nav-links">
-                <li>
-                    <a href="#home">
-                        Home
-                    </a>
-                </li>
-                <li>
-                    <a href="#projects">
-                        Projects
-                    </a>
-                </li>
-                <li>
-                    <a href="#skills">
-                        Skills
-                    </a>
-                </li>
-                <li>
-                    <a href="#about">
-                        About
-                    </a>
-                </li>
-                <li>
-                    <a href="#contact">
-                        Contact
-                    </a>
-                </li>
-            </ul>
-            <div class="nav-actions">
-                <a class="btn btn-secondary" href="#contact">
-                    Hire Me
-                </a>
-                <a class="btn btn-primary" href="#projects">
-                    View Work
-                </a>
-            </div>
-        </div>
+    </button>
+    <nav aria-label="Main navigation" class="nav-panel" id="navPanel">
+     <ul class="nav-links">
+      <li>
+       <a href="#home">
+        Home
+       </a>
+      </li>
+      <li>
+       <a href="#projects">
+        Projects
+       </a>
+      </li>
+      <li>
+       <a href="#skills">
+        Skills
+       </a>
+      </li>
+      <li>
+       <a href="#engineering">
+        Engineering
+       </a>
+      </li>
+      <li>
+       <a href="#about">
+        About
+       </a>
+      </li>
+      <li>
+       <a href="#contact">
+        Contact
+       </a>
+      </li>
+     </ul>
+     <div class="nav-actions">
+      <a class="btn btn-secondary" href="#contact">
+       Hire Me
+      </a>
+      <a class="btn btn-primary" href="#projects">
+       View Work
+      </a>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+   <section class="hero" id="home">
+    <div class="orb orb-red">
     </div>
-</header>
-<main>
-    <section class="hero" id="home">
-        <div class="orb orb-red">
-        </div>
-        <div class="orb orb-green">
-        </div>
-        <div class="orb orb-blue">
-        </div>
-        <div class="orb orb-yellow">
-        </div>
-        <div class="container hero-layout">
-            <div class="hero-copy fade-in">
+    <div class="orb orb-green">
+    </div>
+    <div class="orb orb-blue">
+    </div>
+    <div class="orb orb-yellow">
+    </div>
+    <div class="container hero-layout">
+     <div class="hero-copy fade-in">
       <span class="eyebrow">
-       <span class="dot red">
+       <span aria-hidden="true" class="dot red">
        </span>
-       <span class="dot green">
+       <span aria-hidden="true" class="dot green">
        </span>
-       <span class="dot blue">
+       <span aria-hidden="true" class="dot blue">
        </span>
-       <span class="dot yellow">
+       <span aria-hidden="true" class="dot yellow">
        </span>
-       iOS developer &bull; full-stack developer &bull; product-focused builder
+       Software development portfolio
       </span>
-                <h1>
-                    Building polished digital products with
-                    <span>
-        ValoirTech
+      <h1>
+       Pierre Telfort
+       <br/>
+       <span>
+        Software Developer
        </span>
-                    .
-                </h1>
-                <p>
-                    I create modern web and mobile experiences with a strong focus on usability, visual presentation,
-                    and clean implementation. This portfolio highlights iOS apps, front-end projects, and the product thinking behind them.
-                </p>
-                <div class="hero-actions">
-                    <a class="btn btn-primary" href="#projects">
-                        Explore Projects
-                    </a>
-                    <a class="btn btn-secondary" href="#contact">
-                        Let&rsquo;s Talk
-                    </a>
-                </div>
-                <div aria-label="Social links" class="social-links">
-                    <a class="social-chip" href="https://github.com/ValoirTech/" rel="noreferrer" target="_blank">
-                        GitHub
-                    </a>
-                    <a class="social-chip" href="https://www.linkedin.com/in/pierre-telfort-b0227254/" rel="noreferrer" target="_blank">
-                        LinkedIn
-                    </a>
-                    <a class="social-chip" href="#contact">
-                        Email
-                    </a>
-                </div>
-            </div>
-            <div class="hero-panel fade-in logo-tilt-card" id="logoTiltCard">
-                <div class="hero-logo-wrap">
-                    <picture class="hero-logo-frame">
-                        <source media="(prefers-color-scheme: light)" srcset="./resources/logo/valoirtech-logo-primary-light.png"/>
-                        <source media="(prefers-color-scheme: dark)" srcset="./resources/logo/valoirtech-logo-primary-dark.png"/>
-                        <img alt="ValoirTech primary logo" class="hero-logo" src="./resources/logo/valoirtech-logo-primary-dark.png"/>
-                    </picture>
-                    <div class="logo-scan">
-                    </div>
-                </div>
-                <div class="hero-card-content">
-                    <div class="hero-card-top">
-                        <h2>
-                            ValoirTech
-                        </h2>
-                        <span class="live-badge">
-         live
+      </h1>
+      <p>
+       I build mobile, web and desktop applications and interactive data tools. Explore how I apply programming, software design, algorithms and testing to practical projects.
+      </p>
+      <div class="hero-actions">
+       <a class="btn btn-primary" href="#projects">
+        Explore Projects
+       </a>
+       <a class="btn btn-secondary" href="#contact">
+        Let’s Talk
+       </a>
+      </div>
+      <div aria-label="Core programming languages" class="tags hero-tags">
+       <span class="tag">
+        Java
+       </span>
+       <span class="tag">
+        Python
+       </span>
+       <span class="tag">
+        Swift
+       </span>
+       <span class="tag">
+        JavaScript
+       </span>
+      </div>
+      <div aria-label="Social links" class="social-links">
+       <a class="social-chip" href="https://github.com/ValoirTech/" rel="noreferrer noopener" target="_blank">
+        GitHub
+       </a>
+       <a class="social-chip" href="https://www.linkedin.com/in/pierre-telfort-b0227254/" rel="noreferrer noopener" target="_blank">
+        LinkedIn
+       </a>
+       <a class="social-chip" href="#contact">
+        Email
+       </a>
+      </div>
+     </div>
+     <div class="hero-panel fade-in logo-tilt-card" id="logoTiltCard">
+      <div class="hero-logo-wrap">
+       <picture class="hero-logo-frame">
+        <source media="(prefers-color-scheme: light)" srcset="./resources/logo/valoirtech-logo-primary-light.png"/>
+        <source media="(prefers-color-scheme: dark)" srcset="./resources/logo/valoirtech-logo-primary-dark.png"/>
+        <img alt="ValoirTech primary logo" class="hero-logo" src="./resources/logo/valoirtech-logo-primary-dark.png"/>
+       </picture>
+       <div class="logo-scan">
+       </div>
+      </div>
+      <div class="hero-card-content">
+       <div class="hero-card-top">
+        <h2>
+         ValoirTech
+        </h2>
+        <span class="live-badge">
+         Portfolio project
         </span>
-                    </div>
-                </div>
-                <div class="hero-metrics">
-                    <div class="metric">
-                        <strong>
-                            5+
-                        </strong>
-                        <span>
-         Featured builds
+       </div>
+      </div>
+      <div class="hero-metrics">
+       <div class="metric">
+        <strong>
+         9
+        </strong>
+        <span>
+         Featured projects
         </span>
-                    </div>
-                    <div class="metric">
-                        <strong>
-                            iOS + Web
-                        </strong>
-                        <span>
-         Cross-discipline focus
+       </div>
+       <div class="metric">
+        <strong>
+         5
+        </strong>
+        <span>
+         Recorded demos
         </span>
-                    </div>
-                    <div class="metric">
-                        <strong>
-                            Ready
-                        </strong>
-                        <span>
-         For recruiters &amp; clients
+       </div>
+       <div class="metric">
+        <strong>
+         1
+        </strong>
+        <span>
+         Website to explore
         </span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="section" id="projects">
-        <div class="container">
-            <div class="section-heading fade-in">
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section" id="projects">
+    <div class="container">
+     <div class="section-heading fade-in">
       <span class="eyebrow">
        Selected work
       </span>
-                <h2 class="section-title">
-                    Featured projects across iOS and web.
-                </h2>
-            </div>
-            <div aria-label="Project filters" class="project-filters fade-in" role="tablist">
-                <button aria-selected="true" class="filter-btn active" data-filter="all" role="tab">
-                    All projects
-                </button>
-                <button aria-selected="false" class="filter-btn" data-filter="ios" role="tab">
-                    iOS apps
-                </button>
-                <button aria-selected="false" class="filter-btn" data-filter="web" role="tab">
-                    Web projects
-                </button>
-            </div>
-            <div class="projects-grid">
-                <article class="project-card fade-in" data-category="ios">
-                    <div class="project-media">
-                        <img alt="Cookbook categories screen" loading="lazy" src="resources/images/cookBook.png"/>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-meta">
-                            <div>
-                                <p class="project-subtitle">
-                                    iOS Application
-                                </p>
-                                <h3 class="project-title">
-                                    Cookbook App
-                                </h3>
-                            </div>
-                            <span class="metric-badge">
-          Showcase Ready
+      <h2 class="section-title">
+       Featured projects across mobile, web, desktop and data.
+      </h2>
+     </div>
+     <div aria-label="Filter projects by category" class="project-filters fade-in" hidden="" role="group">
+      <button aria-controls="projects-grid" aria-pressed="true" class="filter-btn active" data-filter="all" type="button">
+       All projects
+      </button>
+      <button aria-controls="projects-grid" aria-pressed="false" class="filter-btn" data-filter="ios" type="button">
+       iOS apps
+      </button>
+      <button aria-controls="projects-grid" aria-pressed="false" class="filter-btn" data-filter="web" type="button">
+       Web projects
+      </button>
+      <button aria-controls="projects-grid" aria-pressed="false" class="filter-btn" data-filter="desktop" type="button">
+       Desktop apps
+      </button>
+      <button aria-controls="projects-grid" aria-pressed="false" class="filter-btn" data-filter="data" type="button">
+       Data analytics
+      </button>
+     </div>
+     <p aria-live="polite" class="result-count" hidden="" id="project-count" role="status">
+     </p>
+     <div class="projects-grid" id="projects-grid">
+      <article class="project-card fade-in" data-category="ios" data-skills="Swift|SwiftUI|Combine|JSON|State management|Data persistence|iOS development|MVVM concepts" id="project-cookcademy" tabindex="-1">
+       <div class="project-media demo-project-media">
+        <img alt="Cookcademy — frame from the recorded demonstration." loading="lazy" src="resources/images/cookcademy-demo.jpg"/>
+        <span class="demo-media-caption">
+         Recorded application demonstration
+        </span>
+       </div>
+       <div class="project-content">
+        <div class="project-meta">
+         <div>
+          <p class="project-subtitle">
+           iOS application
+          </p>
+          <h3 class="project-title">
+           Cookcademy
+          </h3>
+         </div>
+         <span class="metric-badge">
+          Project showcase
          </span>
-                        </div>
-                        <p>
-                            A recipe management app concept that organizes meals by category and guides users through recipe details, ingredients, and navigation flow.
-                        </p>
-                        <ul class="project-points">
-                            <li>
-                                Recipe categories for breakfast, lunch, dinner, and dessert
-                            </li>
-                            <li>
-                                Detailed recipe screens with ingredient lists and descriptions
-                            </li>
-                            <li>
-                                Strong mobile UI presentation for portfolio demos
-                            </li>
-                        </ul>
-                        <div class="tags">
+        </div>
+        <p>
+         A recipe organizer for browsing meal categories, saving favorites and editing recipes, ingredients and cooking directions.
+        </p>
+        <ul class="project-points">
+         <li>
+          Browse breakfast, lunch, dinner and dessert recipes.
+         </li>
+         <li>
+          Open a recipe and review its ingredients and directions.
+         </li>
+         <li>
+          Edit recipe details and save favorites.
+         </li>
+        </ul>
+        <div class="tags">
          <span class="tag">
           Swift
          </span>
-                            <span class="tag">
+         <span class="tag">
           SwiftUI
          </span>
-                            <span class="tag">
-          iOS UI
+         <span class="tag">
+          JSON
          </span>
-                            <span class="tag">
-          Navigation
+         <span class="tag">
+          State management
          </span>
-                        </div>
-                        <div class="project-actions">
-                            <a class="project-link" href="#contact">
-                                Request Demo
-                            </a>
-                            <a class="project-link" href="#contact">
-                                GitHub Link
-                            </a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card fade-in" data-category="ios">
-                    <div class="project-media">
-                        <img alt="Quiz app question screen" loading="lazy" src="resources/images/Quiz1.png"/>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-meta">
-                            <div>
-                                <p class="project-subtitle">
-                                    iOS Application
-                                </p>
-                                <h3 class="project-title">
-                                    Quiz App
-                                </h3>
-                            </div>
-                            <span class="metric-badge">
+        </div>
+        <div class="project-actions">
+         <a aria-label="Watch demo — Cookcademy" class="btn btn-primary" data-card-demo="cookcademy" href="projects/cookcademy/index.html#demo">
+          Watch demo
+         </a>
+         <a aria-label="Project details — Cookcademy" class="btn btn-secondary" href="projects/cookcademy/index.html#details">
+          Project details
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="project-card fade-in" data-category="ios" data-skills="Swift|SwiftUI|SwiftData|AVFoundation|Speech recognition|State management|Data persistence|iOS development|Modular design" id="project-scrum-sessions" tabindex="-1">
+       <div class="project-media demo-project-media">
+        <img alt="ScrumSessions — frame from the recorded demonstration." loading="lazy" src="resources/images/scrum-sessions-demo.jpg"/>
+        <span class="demo-media-caption">
+         Recorded application demonstration
+        </span>
+       </div>
+       <div class="project-content">
+        <div class="project-meta">
+         <div>
+          <p class="project-subtitle">
+           iOS application
+          </p>
+          <h3 class="project-title">
+           ScrumSessions
+          </h3>
+         </div>
+         <span class="metric-badge">
+          Project showcase
+         </span>
+        </div>
+        <p>
+         A daily scrum meeting app that organizes teams, allocates speaking time and records meeting history.
+        </p>
+        <ul class="project-points">
+         <li>
+          Create and edit scrum teams, attendees and meeting duration.
+         </li>
+         <li>
+          Use a timed meeting with speaker transitions.
+         </li>
+         <li>
+          Review meeting history and transcription where supported.
+         </li>
+        </ul>
+        <div class="tags">
+         <span class="tag">
+          SwiftUI
+         </span>
+         <span class="tag">
+          SwiftData
+         </span>
+         <span class="tag">
+          TimerKit
+         </span>
+         <span class="tag">
+          TranscriptionKit
+         </span>
+        </div>
+        <div class="project-actions">
+         <a aria-label="Watch demo — ScrumSessions" class="btn btn-primary" data-card-demo="scrum-sessions" href="projects/scrum-sessions/index.html#demo">
+          Watch demo
+         </a>
+         <a aria-label="Project details — ScrumSessions" class="btn btn-secondary" href="projects/scrum-sessions/index.html#details">
+          Project details
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="project-card fade-in" data-category="web" data-skills="Python|Flask|REST APIs|HTML5|CSS3|JavaScript|JSON|Gunicorn|Object-oriented programming|Business logic|Container configuration|Podman" id="project-car-reservation" tabindex="-1">
+       <div class="project-media demo-project-media">
+        <img alt="Car Reservation System — frame from the recorded demonstration." loading="lazy" src="resources/images/car-reservation-demo.jpg"/>
+        <span class="demo-media-caption">
+         Recorded application demonstration
+        </span>
+       </div>
+       <div class="project-content">
+        <div class="project-meta">
+         <div>
+          <p class="project-subtitle">
+           Full-stack web application
+          </p>
+          <h3 class="project-title">
+           Car Reservation System
+          </h3>
+         </div>
+         <span class="metric-badge">
+          Project showcase
+         </span>
+        </div>
+        <p>
+         A sample car rental system with vehicle search, date-based availability, rental quotes and reservation management.
+        </p>
+        <ul class="project-points">
+         <li>
+          Filter sample vehicles by seats, transmission and rental dates.
+         </li>
+         <li>
+          Review rental charges and optional insurance.
+         </li>
+         <li>
+          Create, view and cancel fictional reservations.
+         </li>
+        </ul>
+        <div class="tags">
+         <span class="tag">
+          Python
+         </span>
+         <span class="tag">
+          Flask
+         </span>
+         <span class="tag">
+          REST API
+         </span>
+         <span class="tag">
+          Gunicorn
+         </span>
+         <span class="tag">
+          Podman
+         </span>
+        </div>
+        <div class="project-actions">
+         <a aria-label="Watch demo — Car Reservation System" class="btn btn-primary" data-card-demo="car-reservation" href="projects/car-reservation/index.html#demo">
+          Watch demo
+         </a>
+         <a aria-label="Project details — Car Reservation System" class="btn btn-secondary" href="projects/car-reservation/index.html#details">
+          Project details
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="project-card fade-in" data-category="data" data-skills="Python|Streamlit|Pandas|Plotly|Data cleaning|Data visualization|Data analytics|Interactive filtering" id="project-911-dashboard" tabindex="-1">
+       <div class="project-media demo-project-media">
+        <img alt="911 / Crime Statistics Dashboard — frame from the recorded demonstration." loading="lazy" src="resources/images/911-dashboard-demo.jpg"/>
+        <span class="demo-media-caption">
+         Recorded application demonstration
+        </span>
+       </div>
+       <div class="project-content">
+        <div class="project-meta">
+         <div>
+          <p class="project-subtitle">
+           Data analytics application
+          </p>
+          <h3 class="project-title">
+           911 / Crime Statistics Dashboard
+          </h3>
+         </div>
+         <span class="metric-badge">
+          Project showcase
+         </span>
+        </div>
+        <p>
+         An interactive analytics dashboard that ingests incident datasets, detects schemas, cleans timestamps and visualizes call and crime patterns.
+        </p>
+        <ul class="project-points">
+         <li>
+          Load supported synthetic 911 or crime datasets.
+         </li>
+         <li>
+          Filter incidents by date and call type.
+         </li>
+         <li>
+          Explore summary metrics, charts, tables and maps.
+         </li>
+        </ul>
+        <div class="tags">
+         <span class="tag">
+          Python
+         </span>
+         <span class="tag">
+          Streamlit
+         </span>
+         <span class="tag">
+          Pandas
+         </span>
+         <span class="tag">
+          Plotly
+         </span>
+        </div>
+        <div class="project-actions">
+         <a aria-label="Watch demo — 911 / Crime Statistics Dashboard" class="btn btn-primary" data-card-demo="911-dashboard" href="projects/911-dashboard/index.html#demo">
+          Watch demo
+         </a>
+         <a aria-label="Project details — 911 / Crime Statistics Dashboard" class="btn btn-secondary" href="projects/911-dashboard/index.html#details">
+          Project details
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="project-card fade-in" data-category="desktop" data-skills="Java|Swing|AWT|Graphics2D|Object-oriented programming|Algorithms|Data structures|Bézier curves|State machines|Event-driven programming|JUnit|Maven|Podman|CI configuration|Container configuration|Technical documentation" id="project-traffic-simulator" tabindex="-1">
+       <div class="project-media demo-project-media">
+        <img alt="Traffic Intersection Simulator — frame from the recorded demonstration." loading="lazy" src="resources/images/traffic-simulator-demo.jpg"/>
+        <span class="demo-media-caption">
+         Recorded application demonstration
+        </span>
+       </div>
+       <div class="project-content">
+        <div class="project-meta">
+         <div>
+          <p class="project-subtitle">
+           Java desktop application
+          </p>
+          <h3 class="project-title">
+           Traffic Intersection Simulator
+          </h3>
+         </div>
+         <span class="metric-badge">
+          Project showcase
+         </span>
+        </div>
+        <p>
+         A four-way intersection simulator with dedicated turning lanes, demand-responsive signals, continuous vehicle circulation and real-time vehicle monitoring.
+        </p>
+        <ul class="project-points">
+         <li>
+          Add vehicles before or during the simulation.
+         </li>
+         <li>
+          Observe protected left turns followed by straight and right traffic.
+         </li>
+         <li>
+          Inspect individual vehicle IDs, routes, speed and trip counts.
+         </li>
+        </ul>
+        <div class="tags">
+         <span class="tag">
+          Java 21
+         </span>
+         <span class="tag">
+          Swing
+         </span>
+         <span class="tag">
+          Graphics2D
+         </span>
+         <span class="tag">
+          Maven
+         </span>
+         <span class="tag">
+          JUnit
+         </span>
+         <span class="tag">
+          Podman
+         </span>
+        </div>
+        <div class="project-actions">
+         <a aria-label="Watch demo — Traffic Intersection Simulator" class="btn btn-primary" data-card-demo="traffic-simulator" href="projects/traffic-simulator/index.html#demo">
+          Watch demo
+         </a>
+         <a aria-label="Project details — Traffic Intersection Simulator" class="btn btn-secondary" href="projects/traffic-simulator/index.html#details">
+          Project details
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="project-card fade-in" data-category="ios" data-skills="Swift|SwiftUI|State management|iOS development" id="project-quiz-app" tabindex="-1">
+       <div class="project-media">
+        <img alt="Quiz app question screen" loading="lazy" src="resources/images/Quiz1.png"/>
+       </div>
+       <div class="project-content">
+        <div class="project-meta">
+         <div>
+          <p class="project-subtitle">
+           iOS Application
+          </p>
+          <h3 class="project-title">
+           Quiz App
+          </h3>
+         </div>
+         <span class="metric-badge">
           Interactive UI
          </span>
-                        </div>
-                        <p>
-                            A quiz experience built around multiple-choice interaction, progress tracking, and results feedback with a bold visual style.
-                        </p>
-                        <ul class="project-points">
-                            <li>
-                                Intro screen, question flow, and final score experience
-                            </li>
-                            <li>
-                                Focus on state-driven interaction and user progression
-                            </li>
-                            <li>
-                                Strong candidate for app demo presentation
-                            </li>
-                        </ul>
-                        <div class="tags">
+        </div>
+        <p>
+         A quiz experience built around multiple-choice interaction, progress tracking, and results feedback with a bold visual style.
+        </p>
+        <ul class="project-points">
+         <li>
+          Intro screen, question flow, and final score experience
+         </li>
+         <li>
+          Focus on state-driven interaction and user progression
+         </li>
+         <li>
+          Interactive question and results screens
+         </li>
+        </ul>
+        <div class="tags">
          <span class="tag">
           Swift
          </span>
-                            <span class="tag">
+         <span class="tag">
           SwiftUI
          </span>
-                            <span class="tag">
+         <span class="tag">
           State Management
          </span>
-                            <span class="tag">
+         <span class="tag">
           UX Flow
          </span>
-                        </div>
-                        <div class="project-actions">
-                            <a class="project-link" href="#contact">
-                                Request Demo
-                            </a>
-                            <a class="project-link" href="#contact">
-                                GitHub Link
-                            </a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card fade-in" data-category="web">
-                    <div class="project-media">
-                        <img alt="Dallas Riders website screenshot" loading="lazy" src="resources/images/DallasRyder-project.png"/>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-meta">
-                            <div>
-                                <p class="project-subtitle">
-                                    Responsive Website
-                                </p>
-                                <h3 class="project-title">
-                                    Dallas Riders
-                                </h3>
-                            </div>
-                            <span class="metric-badge">
+        </div>
+        <div class="project-actions">
+         <a aria-label="Request a demo — Quiz App" class="project-link" href="#contact">
+          Request a demo
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="project-card fade-in" data-category="web" data-skills="HTML5|CSS3|Responsive design|UI design" id="project-dallas-riders" tabindex="-1">
+       <div class="project-media">
+        <img alt="Dallas Riders website screenshot" loading="lazy" src="resources/images/DallasRyder-project.png"/>
+       </div>
+       <div class="project-content">
+        <div class="project-meta">
+         <div>
+          <p class="project-subtitle">
+           Responsive Website
+          </p>
+          <h3 class="project-title">
+           Dallas Riders
+          </h3>
+         </div>
+         <span class="metric-badge">
           Community Site
          </span>
-                        </div>
-                        <p>
-                            A community-focused cycling website created to present events, locations, and group energy through bold imagery and clear sections.
-                        </p>
-                        <ul class="project-points">
-                            <li>
-                                Image-driven storytelling for a community audience
-                            </li>
-                            <li>
-                                Event and location oriented layout structure
-                            </li>
-                            <li>
-                                Marketing-style web presentation
-                            </li>
-                        </ul>
-                        <div class="tags">
+        </div>
+        <p>
+         A community-focused cycling website created to present events, locations, and group energy through bold imagery and clear sections.
+        </p>
+        <ul class="project-points">
+         <li>
+          Image-driven storytelling for a community audience
+         </li>
+         <li>
+          Event and location oriented layout structure
+         </li>
+         <li>
+          Marketing-style web presentation
+         </li>
+        </ul>
+        <div class="tags">
          <span class="tag">
           HTML
          </span>
-                            <span class="tag">
+         <span class="tag">
           CSS
          </span>
-                            <span class="tag">
+         <span class="tag">
           Responsive Design
          </span>
-                            <span class="tag">
+         <span class="tag">
           Landing Page
          </span>
-                        </div>
-                        <div class="project-actions">
-                            <a class="project-link" href="#contact">
-                                Live Demo
-                            </a>
-                            <a class="project-link" href="#contact">
-                                GitHub Link
-                            </a>
-                        </div>
-                    </div>
-                </article>
-                <article class="project-card fade-in" data-category="web">
-                    <div class="project-media">
-                        <img alt="Fotomatic landing page screenshot" loading="lazy" src="resources/images/fotomatic-project.png"/>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-meta">
-                            <div>
-                                <p class="project-subtitle">
-                                    Responsive Website
-                                </p>
-                                <h3 class="project-title">
-                                    Fotomatic
-                                </h3>
-                            </div>
-                            <span class="metric-badge">
+        </div>
+        <div class="project-actions">
+         <a aria-label="Request a demo — Dallas Riders" class="project-link" href="#contact">
+          Request a demo
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="project-card fade-in" data-category="web" data-skills="HTML5|CSS3|Responsive design|UI design" id="project-fotomatic" tabindex="-1">
+       <div class="project-media">
+        <img alt="Fotomatic landing page screenshot" loading="lazy" src="resources/images/fotomatic-project.png"/>
+       </div>
+       <div class="project-content">
+        <div class="project-meta">
+         <div>
+          <p class="project-subtitle">
+           Responsive Website
+          </p>
+          <h3 class="project-title">
+           Fotomatic
+          </h3>
+         </div>
+         <span class="metric-badge">
           Product Landing
          </span>
-                        </div>
-                        <p>
-                            A product landing page for a photography brand, designed around a strong hero section, product imagery, and call-to-action hierarchy.
-                        </p>
-                        <ul class="project-points">
-                            <li>
-                                Clear hero section and product marketing hierarchy
-                            </li>
-                            <li>
-                                Visual-first design for promotion and conversion
-                            </li>
-                            <li>
-                                Front-end layout and presentation work
-                            </li>
-                        </ul>
-                        <div class="tags">
+        </div>
+        <p>
+         A product landing page for a photography brand, designed around a strong hero section, product imagery, and call-to-action hierarchy.
+        </p>
+        <ul class="project-points">
+         <li>
+          Clear hero section and product marketing hierarchy
+         </li>
+         <li>
+          Visual-first design for promotion and conversion
+         </li>
+         <li>
+          Front-end layout and presentation work
+         </li>
+        </ul>
+        <div class="tags">
          <span class="tag">
           HTML
          </span>
-                            <span class="tag">
+         <span class="tag">
           CSS
          </span>
-                            <span class="tag">
+         <span class="tag">
           Marketing UI
          </span>
-                            <span class="tag">
+         <span class="tag">
           Front-End
          </span>
-                        </div>
-                        <div class="project-actions">
-                            <a class="project-link" href="#contact">
-                                Live Demo
-                            </a>
-                            <a class="project-link" href="#contact">
-                                GitHub Link
-                            </a>
-                        </div>
-                    </div>
-                </article>
-            </div>
         </div>
-    </section>
-    <section class="section" id="skills">
-        <div class="container">
-            <div class="fade-in">
+        <div class="project-actions">
+         <a aria-label="Request a demo — Fotomatic" class="project-link" href="#contact">
+          Request a demo
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="project-card fade-in" data-category="web" data-skills="HTML5|CSS3|JavaScript|Responsive design|CSS Grid|Flexbox|Glassmorphism|DOM manipulation|UI design|Accessibility practices|Git|GitHub|cPanel|Media optimization|Technical documentation|Interactive filtering" id="project-valoirtech" tabindex="-1">
+       <div class="project-media demo-project-media portfolio-media">
+        <picture>
+         <source media="(prefers-color-scheme: light)" srcset="resources/logo/valoirtech-logo-primary-light.png"/>
+         <img alt="ValoirTech multicolor brand logo" loading="lazy" src="resources/logo/valoirtech-logo-primary-dark.png"/>
+        </picture>
+        <span class="demo-media-caption">
+         The website you are exploring
+        </span>
+       </div>
+       <div class="project-content">
+        <div class="project-meta">
+         <div>
+          <p class="project-subtitle">
+           Frontend development
+          </p>
+          <h3 class="project-title">
+           ValoirTech — Developer Portfolio
+          </h3>
+         </div>
+         <span class="metric-badge">
+          Interactive website
+         </span>
+        </div>
+        <p>
+         A responsive portfolio with glassmorphism, animated branding, theme-aware styling and accessible project exploration.
+        </p>
+        <ul class="project-points">
+         <li>
+          Semantic HTML, CSS Grid and Flexbox layouts.
+         </li>
+         <li>
+          JavaScript category filters and skill-to-project discovery.
+         </li>
+         <li>
+          Five optimized recordings and future live demo configuration.
+         </li>
+        </ul>
+        <div class="tags">
+         <span class="tag">
+          HTML5
+         </span>
+         <span class="tag">
+          CSS3
+         </span>
+         <span class="tag">
+          JavaScript
+         </span>
+         <span class="tag">
+          Responsive design
+         </span>
+         <span class="tag">
+          cPanel
+         </span>
+        </div>
+        <div class="project-actions">
+         <a aria-label="Explore this website — ValoirTech — Developer Portfolio" class="btn btn-primary" href="#home">
+          Explore this website
+         </a>
+         <a aria-label="Technical details — ValoirTech — Developer Portfolio" class="btn btn-secondary" href="projects/valoirtech/index.html">
+          Technical details
+         </a>
+        </div>
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="section" id="skills">
+    <div class="container">
+     <div class="section-heading fade-in">
       <span class="eyebrow">
-       Core strengths
+       Applied technical skills
       </span>
-                <h2 class="section-title">
-                    Technical skills organized by discipline.
-                </h2>
-            </div>
-            <div class="skills-grid">
-                <article class="skill-card fade-in">
-                    <h3>
-                        iOS Development
-                    </h3>
-                    <p>
-                        Building mobile interfaces and app flows that feel structured, polished, and user-friendly.
-                    </p>
-                    <ul class="skill-list">
-                        <li>
-                            Swift
-                        </li>
-                        <li>
-                            SwiftUI
-                        </li>
-                        <li>
-                            App Navigation
-                        </li>
-                        <li>
-                            UI Prototyping
-                        </li>
-                    </ul>
-                </article>
-                <article class="skill-card fade-in">
-                    <h3>
-                        Front-End
-                    </h3>
-                    <p>
-                        Creating responsive websites with strong layout systems, visual hierarchy, and clean interaction patterns.
-                    </p>
-                    <ul class="skill-list">
-                        <li>
-                            HTML5
-                        </li>
-                        <li>
-                            CSS3
-                        </li>
-                        <li>
-                            JavaScript
-                        </li>
-                        <li>
-                            React
-                        </li>
-                    </ul>
-                </article>
-                <article class="skill-card fade-in">
-                    <h3>
-                        Back-End
-                    </h3>
-                    <p>
-                        Supporting modern application features with practical server-side skills and full-stack understanding.
-                    </p>
-                    <ul class="skill-list">
-                        <li>
-                            Node.js
-                        </li>
-                        <li>
-                            Python
-                        </li>
-                        <li>
-                            Java
-                        </li>
-                        <li>
-                            REST APIs
-                        </li>
-                    </ul>
-                </article>
-                <article class="skill-card fade-in">
-                    <h3>
-                        Workflow &amp; Tools
-                    </h3>
-                    <p>
-                        Using modern tools to manage code, iteration, deployment, and portfolio-ready product work.
-                    </p>
-                    <ul class="skill-list">
-                        <li>
-                            Git
-                        </li>
-                        <li>
-                            GitHub
-                        </li>
-                        <li>
-                            Responsive Design
-                        </li>
-                        <li>
-                            UI Presentation
-                        </li>
-                    </ul>
-                </article>
-            </div>
-        </div>
-    </section>
-    <section class="section" id="about">
-        <div class="container">
-            <div class="fade-in">
+      <h2 class="section-title">
+       Skills &amp; technologies
+      </h2>
+      <p class="section-lead">
+       Skills demonstrated or explored in these projects, with links to concrete examples. Build and deployment configuration does not imply production experience.
+      </p>
+     </div>
+     <div class="skills-grid">
+      <article class="skill-card fade-in">
+       <h3>
+        Programming languages
+       </h3>
+       <p>
+        Applied across the portfolio.
+       </p>
+       <ul class="skill-tags">
+        <li class="tag">
+         Java
+        </li>
+        <li class="tag">
+         Python
+        </li>
+        <li class="tag">
+         Swift
+        </li>
+        <li class="tag">
+         JavaScript
+        </li>
+        <li class="tag">
+         HTML5
+        </li>
+        <li class="tag">
+         CSS3
+        </li>
+       </ul>
+       <h4>
+        Project evidence
+       </h4>
+       <ul class="evidence-links">
+        <li>
+         <a href="#project-traffic-simulator">
+          Traffic Intersection Simulator
+         </a>
+        </li>
+        <li>
+         <a href="#project-car-reservation">
+          Car Reservation System
+         </a>
+        </li>
+        <li>
+         <a href="#project-911-dashboard">
+          911 / Crime Statistics Dashboard
+         </a>
+        </li>
+        <li>
+         <a href="#project-cookcademy">
+          Cookcademy
+         </a>
+        </li>
+        <li>
+         <a href="#project-valoirtech">
+          ValoirTech — Developer Portfolio
+         </a>
+        </li>
+       </ul>
+      </article>
+      <article class="skill-card fade-in">
+       <h3>
+        iOS development
+       </h3>
+       <p>
+        Native UI, local persistence and application state.
+       </p>
+       <ul class="skill-tags">
+        <li class="tag">
+         SwiftUI
+        </li>
+        <li class="tag">
+         SwiftData
+        </li>
+        <li class="tag">
+         Combine
+        </li>
+        <li class="tag">
+         AVFoundation
+        </li>
+        <li class="tag">
+         Speech recognition
+        </li>
+        <li class="tag">
+         State management
+        </li>
+        <li class="tag">
+         Data persistence
+        </li>
+        <li class="tag">
+         MVVM concepts
+        </li>
+       </ul>
+       <h4>
+        Project evidence
+       </h4>
+       <ul class="evidence-links">
+        <li>
+         <a href="#project-cookcademy">
+          Cookcademy
+         </a>
+        </li>
+        <li>
+         <a href="#project-scrum-sessions">
+          ScrumSessions
+         </a>
+        </li>
+        <li>
+         <a href="#project-quiz-app">
+          Quiz App
+         </a>
+        </li>
+       </ul>
+      </article>
+      <article class="skill-card fade-in">
+       <h3>
+        Frontend development
+       </h3>
+       <p>
+        Responsive interfaces and browser interaction.
+       </p>
+       <ul class="skill-tags">
+        <li class="tag">
+         Responsive design
+        </li>
+        <li class="tag">
+         CSS Grid
+        </li>
+        <li class="tag">
+         Flexbox
+        </li>
+        <li class="tag">
+         Glassmorphism
+        </li>
+        <li class="tag">
+         DOM manipulation
+        </li>
+        <li class="tag">
+         UI design
+        </li>
+        <li class="tag">
+         Accessibility practices
+        </li>
+       </ul>
+       <h4>
+        Project evidence
+       </h4>
+       <ul class="evidence-links">
+        <li>
+         <a href="#project-valoirtech">
+          ValoirTech — Developer Portfolio
+         </a>
+        </li>
+        <li>
+         <a href="#project-dallas-riders">
+          Dallas Riders
+         </a>
+        </li>
+        <li>
+         <a href="#project-fotomatic">
+          Fotomatic
+         </a>
+        </li>
+        <li>
+         <a href="#project-car-reservation">
+          Car Reservation System
+         </a>
+        </li>
+       </ul>
+      </article>
+      <article class="skill-card fade-in">
+       <h3>
+        Backend development
+       </h3>
+       <p>
+        Server-side request handling and rental workflows.
+       </p>
+       <ul class="skill-tags">
+        <li class="tag">
+         Flask
+        </li>
+        <li class="tag">
+         REST APIs
+        </li>
+        <li class="tag">
+         JSON
+        </li>
+        <li class="tag">
+         Gunicorn
+        </li>
+        <li class="tag">
+         Business logic
+        </li>
+       </ul>
+       <h4>
+        Project evidence
+       </h4>
+       <ul class="evidence-links">
+        <li>
+         <a href="#project-car-reservation">
+          Car Reservation System
+         </a>
+        </li>
+       </ul>
+      </article>
+      <article class="skill-card fade-in">
+       <h3>
+        Data analytics
+       </h3>
+       <p>
+        Dataset ingestion, transformation and visualization.
+       </p>
+       <ul class="skill-tags">
+        <li class="tag">
+         Streamlit
+        </li>
+        <li class="tag">
+         Pandas
+        </li>
+        <li class="tag">
+         Plotly
+        </li>
+        <li class="tag">
+         Data cleaning
+        </li>
+        <li class="tag">
+         Data visualization
+        </li>
+        <li class="tag">
+         Interactive filtering
+        </li>
+       </ul>
+       <h4>
+        Project evidence
+       </h4>
+       <ul class="evidence-links">
+        <li>
+         <a href="#project-911-dashboard">
+          911 / Crime Statistics Dashboard
+         </a>
+        </li>
+       </ul>
+      </article>
+      <article class="skill-card fade-in">
+       <h3>
+        Desktop development
+       </h3>
+       <p>
+        Event-driven graphical simulations.
+       </p>
+       <ul class="skill-tags">
+        <li class="tag">
+         Swing
+        </li>
+        <li class="tag">
+         AWT
+        </li>
+        <li class="tag">
+         Graphics2D
+        </li>
+        <li class="tag">
+         Event-driven programming
+        </li>
+       </ul>
+       <h4>
+        Project evidence
+       </h4>
+       <ul class="evidence-links">
+        <li>
+         <a href="#project-traffic-simulator">
+          Traffic Intersection Simulator
+         </a>
+        </li>
+       </ul>
+      </article>
+      <article class="skill-card fade-in">
+       <h3>
+        Software engineering
+       </h3>
+       <p>
+        Structured models, mathematical routes and tests.
+       </p>
+       <ul class="skill-tags">
+        <li class="tag">
+         Object-oriented programming
+        </li>
+        <li class="tag">
+         Algorithms
+        </li>
+        <li class="tag">
+         Data structures
+        </li>
+        <li class="tag">
+         Bézier curves
+        </li>
+        <li class="tag">
+         State machines
+        </li>
+        <li class="tag">
+         JUnit
+        </li>
+        <li class="tag">
+         Modular design
+        </li>
+        <li class="tag">
+         Technical documentation
+        </li>
+       </ul>
+       <h4>
+        Project evidence
+       </h4>
+       <ul class="evidence-links">
+        <li>
+         <a href="#project-traffic-simulator">
+          Traffic Intersection Simulator
+         </a>
+        </li>
+        <li>
+         <a href="#project-car-reservation">
+          Car Reservation System
+         </a>
+        </li>
+        <li>
+         <a href="#project-scrum-sessions">
+          ScrumSessions
+         </a>
+        </li>
+       </ul>
+      </article>
+      <article class="skill-card fade-in">
+       <h3>
+        Developer tools &amp; deployment
+       </h3>
+       <p>
+        Version control, build tooling and deployment configuration.
+       </p>
+       <ul class="skill-tags">
+        <li class="tag">
+         Git
+        </li>
+        <li class="tag">
+         GitHub
+        </li>
+        <li class="tag">
+         Maven
+        </li>
+        <li class="tag">
+         Podman
+        </li>
+        <li class="tag">
+         CI configuration
+        </li>
+        <li class="tag">
+         Container configuration
+        </li>
+        <li class="tag">
+         cPanel
+        </li>
+        <li class="tag">
+         Media optimization
+        </li>
+       </ul>
+       <h4>
+        Project evidence
+       </h4>
+       <ul class="evidence-links">
+        <li>
+         <a href="#project-valoirtech">
+          ValoirTech — Developer Portfolio
+         </a>
+        </li>
+        <li>
+         <a href="#project-traffic-simulator">
+          Traffic Intersection Simulator
+         </a>
+        </li>
+        <li>
+         <a href="#project-car-reservation">
+          Car Reservation System
+         </a>
+        </li>
+       </ul>
+      </article>
+     </div>
+     <section aria-labelledby="explorer-title" class="about-card skill-explorer" hidden="" id="skill-explorer">
+      <h3 id="explorer-title">
+       Explore skills by project
+      </h3>
+      <p>
+       Select a technology or engineering concept to see related work.
+      </p>
+      <label for="skill-select">
+       Choose a skill
+      </label>
+      <select id="skill-select">
+       <option value="">
+        All skills
+       </option>
+      </select>
+      <p aria-live="polite" class="result-count" id="skill-results-count" role="status">
+      </p>
+      <ul class="skill-results" id="skill-results">
+      </ul>
+     </section>
+     <p class="section-lead skill-note">
+      The projects include educational exercises and sample-code adaptations. I describe the demonstrated techniques rather than claiming mastery or production experience with every tool.
+     </p>
+    </div>
+   </section>
+   <section class="section" id="engineering">
+    <div class="container">
+     <div class="section-heading fade-in">
+      <span class="eyebrow">
+       Engineering in practice
+      </span>
+      <h2 class="section-title">
+       How I solve problems
+      </h2>
+      <p class="section-lead">
+       Examples of software design and problem-solving demonstrated in the portfolio.
+      </p>
+     </div>
+     <div class="engineering-grid">
+      <article class="about-card fade-in">
+       <h3>
+        Application architecture
+       </h3>
+       <p>
+        Model/view separation in the traffic simulator and modular iOS components.
+       </p>
+       <a class="evidence-link" href="#project-traffic-simulator">
+        Explore Traffic Intersection Simulator
+       </a>
+      </article>
+      <article class="about-card fade-in">
+       <h3>
+        Mathematical problem-solving
+       </h3>
+       <p>
+        Precomputed paths, Bézier curves, interpolation and route conflict checks.
+       </p>
+       <a class="evidence-link" href="#project-traffic-simulator">
+        Explore Traffic Intersection Simulator
+       </a>
+      </article>
+      <article class="about-card fade-in">
+       <h3>
+        Business logic &amp; APIs
+       </h3>
+       <p>
+        Rental pricing, availability and reservation endpoints.
+       </p>
+       <a class="evidence-link" href="#project-car-reservation">
+        Explore Car Reservation System
+       </a>
+      </article>
+      <article class="about-card fade-in">
+       <h3>
+        Data engineering fundamentals
+       </h3>
+       <p>
+        Schema detection, timestamp cleaning, interactive plots and filtering.
+       </p>
+       <a class="evidence-link" href="#project-911-dashboard">
+        Explore 911 / Crime Statistics Dashboard
+       </a>
+      </article>
+      <article class="about-card fade-in">
+       <h3>
+        State &amp; persistence
+       </h3>
+       <p>
+        Recipe data in JSON and meeting history in SwiftData.
+       </p>
+       <a class="evidence-link" href="#project-cookcademy">
+        Explore Cookcademy
+       </a>
+      </article>
+      <article class="about-card fade-in">
+       <h3>
+        Quality &amp; maintainability
+       </h3>
+       <p>
+        JUnit tests, source documentation and reproducible Maven/container configuration.
+       </p>
+       <a class="evidence-link" href="#project-traffic-simulator">
+        Explore Traffic Intersection Simulator
+       </a>
+      </article>
+     </div>
+     <h3 class="process-title">
+      My development workflow
+     </h3>
+     <ol class="process-grid">
+      <li class="about-card">
+       <h4>
+        Plan
+       </h4>
+       <p>
+        Identify the problem, intended users and core features.
+       </p>
+      </li>
+      <li class="about-card">
+       <h4>
+        Design
+       </h4>
+       <p>
+        Separate presentation, data and behavior; choose appropriate tools.
+       </p>
+      </li>
+      <li class="about-card">
+       <h4>
+        Implement
+       </h4>
+       <p>
+        Build and iterate on a working feature.
+       </p>
+      </li>
+      <li class="about-card">
+       <h4>
+        Test &amp; debug
+       </h4>
+       <p>
+        Check normal flows, edge cases and failure paths.
+       </p>
+      </li>
+      <li class="about-card">
+       <h4>
+        Document
+       </h4>
+       <p>
+        Explain architecture, setup, design decisions and limitations.
+       </p>
+      </li>
+      <li class="about-card">
+       <h4>
+        Package &amp; demonstrate
+       </h4>
+       <p>
+        Prepare builds or recordings and verify the presentation before sharing.
+       </p>
+      </li>
+     </ol>
+    </div>
+   </section>
+   <section class="section" id="about">
+    <div class="container">
+     <div class="fade-in">
       <span class="eyebrow">
        About Pierre
       </span>
-                <h2 class="section-title">
-                    Developer focused on clean UI and practical products.
-                </h2>
-            </div>
-            <div class="about-grid">
-                <article class="about-card fade-in">
-                    <div class="about-bio">
-                        <h3>
-                            Professional summary
-                        </h3>
-                        <p>
-                            I&rsquo;m Pierre Telfort, an iOS and full-stack developer who enjoys building polished interfaces and turning project ideas into clear, usable digital experiences.
-                        </p>
-                        <p>
-                            ValoirTech is the brand direction for my portfolio: modern, colorful, product-focused, and built around clean execution.
-                        </p>
-                    </div>
-                </article>
-                <aside class="about-card fade-in">
-                    <h3>
-                        What I bring
-                    </h3>
-                    <div class="about-highlights">
-                        <div class="highlight">
-                            <strong>
-                                Product-oriented thinking
-                            </strong>
-                            <p>
-                                I focus on how a project is experienced, not only how it is coded.
-                            </p>
-                        </div>
-                        <div class="highlight">
-                            <strong>
-                                Visual presentation
-                            </strong>
-                            <p>
-                                I care about spacing, hierarchy, responsive behavior, and polished demos.
-                            </p>
-                        </div>
-                        <div class="highlight">
-                            <strong>
-                                Cross-platform mindset
-                            </strong>
-                            <p>
-                                I work across iOS, front-end, and full-stack development.
-                            </p>
-                        </div>
-                    </div>
-                </aside>
-            </div>
+      <h2 class="section-title">
+       Software development with a practical, cross-platform focus.
+      </h2>
+     </div>
+     <div class="about-grid">
+      <article class="about-card fade-in">
+       <div class="about-bio">
+        <h3>
+         Professional summary
+        </h3>
+        <p>
+         I’m Pierre Telfort, a software developer building a portfolio across Java, Python, Swift and web technologies. I enjoy turning requirements into usable applications and understanding the engineering behind them.
+        </p>
+        <p>
+         ValoirTech is my portfolio of practical and educational projects. I use demonstrations, architecture summaries and testing notes to communicate what each application does and how it works.
+        </p>
+       </div>
+      </article>
+      <aside class="about-card fade-in">
+       <h3>
+        What I bring
+       </h3>
+       <div class="about-highlights">
+        <div class="highlight">
+         <strong>
+          Product-oriented thinking
+         </strong>
+         <p>
+          I focus on how a project is experienced, not only how it is coded.
+         </p>
         </div>
-    </section>
-    <section class="section" id="contact">
-        <div class="container">
-            <div class="fade-in">
+        <div class="highlight">
+         <strong>
+          Visual presentation
+         </strong>
+         <p>
+          I care about spacing, hierarchy, responsive behavior, and polished demos.
+         </p>
+        </div>
+        <div class="highlight">
+         <strong>
+          Cross-platform mindset
+         </strong>
+         <p>
+          My projects span native iOS interfaces, web services, desktop simulations and data analytics.
+         </p>
+        </div>
+       </div>
+      </aside>
+     </div>
+    </div>
+   </section>
+   <section class="section" id="contact">
+    <div class="container">
+     <div class="fade-in">
       <span class="eyebrow">
        Contact
       </span>
-                <h2 class="section-title">
-                    Let&rsquo;s build something strong together.
-                </h2>
-            </div>
-            <div class="contact-grid">
-                <article class="contact-card fade-in">
-                    <h3>
-                        Reach out
-                    </h3>
-                    <ul class="contact-list">
-                        <li>
-                            <a href="https://www.linkedin.com/in/pierre-telfort-b0227254/" rel="noreferrer" target="_blank">
-                                LinkedIn Profile
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/ValoirTech/" rel="noreferrer" target="_blank">
-                                GitHub Profile
-                            </a>
-                        </li>
-                    </ul>
-                </article>
-                <article class="contact-card fade-in">
-                    <h3>
-                        Send a message
-                    </h3>
-                    <form action="https://api.web3forms.com/submit" class="contact-form" method="POST">
-                        <input name="access_key" type="hidden" value="9e557c4e-c0c1-444b-ade7-1f0a166289ba"/>
-                        <div class="form-row">
-                            <label for="name">
-                                Name
-                            </label>
-                            <input id="name" name="name" placeholder="Your name" required="" type="text"/>
-                        </div>
-                        <div class="form-row">
-                            <label for="email">
-                                Email
-                            </label>
-                            <input id="email" name="email" placeholder="Your email address" required="" type="email"/>
-                        </div>
-                        <div class="form-row">
-                            <label for="message">
-                                Message
-                            </label>
-                            <textarea id="message" name="message" placeholder="Tell me about your project or opportunity" required=""></textarea>
-                        </div>
-                        <input class="hidden" name="botcheck" style="display: none;" type="checkbox"/>
-                        <button class="btn btn-primary" type="submit">
-                            Send Message
-                        </button>
-                    </form>
-                </article>
-            </div>
-        </div>
-    </section>
-</main>
-<footer class="site-footer">
-    <div class="container footer-grid">
-        <p class="footer-copy">
-            &copy; 2026 ValoirTech. All Rights Reserved.
-            <a class="terms" href="./Terms.html">
-                Terms and Conditions
-            </a>
+      <h2 class="section-title">
+       Let’s build something strong together.
+      </h2>
+     </div>
+     <div class="contact-grid">
+      <article class="contact-card fade-in">
+       <h3>
+        Reach out
+       </h3>
+       <ul class="contact-list">
+        <li>
+         <a href="https://www.linkedin.com/in/pierre-telfort-b0227254/" rel="noreferrer noopener" target="_blank">
+          LinkedIn Profile
+         </a>
+        </li>
+        <li>
+         <a href="https://github.com/ValoirTech/" rel="noreferrer noopener" target="_blank">
+          GitHub Profile
+         </a>
+        </li>
+       </ul>
+      </article>
+      <article class="contact-card fade-in">
+       <h3>
+        Send a message
+       </h3>
+       <form action="https://api.web3forms.com/submit" class="contact-form" method="POST">
+        <p class="form-note">
+         Messages are sent through Web3Forms, a third-party form service. Please do not include passwords or sensitive information.
         </p>
-        <div class="footer-links">
-            <a href="#home">
-                Home
-            </a>
-            <a href="#projects">
-                Projects
-            </a>
-            <a href="#contact">
-                Contact
-            </a>
+        <input name="access_key" type="hidden" value="9e557c4e-c0c1-444b-ade7-1f0a166289ba"/>
+        <div class="form-row">
+         <label for="name">
+          Name
+         </label>
+         <input autocomplete="name" id="name" maxlength="120" name="name" placeholder="Your name" required="" type="text"/>
         </div>
+        <div class="form-row">
+         <label for="email">
+          Email
+         </label>
+         <input autocomplete="email" id="email" maxlength="254" name="email" placeholder="Your email address" required="" type="email"/>
+        </div>
+        <div class="form-row">
+         <label for="message">
+          Message
+         </label>
+         <textarea id="message" maxlength="3000" name="message" placeholder="Tell me about your project or opportunity" required=""></textarea>
+        </div>
+        <input class="hidden" hidden="" name="botcheck" type="checkbox"/>
+        <button class="btn btn-primary" type="submit">
+         Send Message
+        </button>
+       </form>
+      </article>
+     </div>
     </div>
-</footer>
-<a aria-label="Back to top" class="back-to-top" href="#home" id="backToTop">
-    &uarr;
-</a>
-<script src="./resources/JS/app.js">
-</script>
-</body>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-grid">
+    <p class="footer-copy">
+     © 2026 ValoirTech. All Rights Reserved.
+     <a class="terms" href="./Terms.html">
+      Terms and Conditions
+     </a>
+    </p>
+    <div class="footer-links">
+     <a href="#home">
+      Home
+     </a>
+     <a href="#projects">
+      Projects
+     </a>
+     <a href="#contact">
+      Contact
+     </a>
+    </div>
+   </div>
+  </footer>
+  <a aria-label="Back to top" class="back-to-top" hidden="" href="#home" id="backToTop">
+   ↑
+  </a>
+  <script defer="" src="./resources/JS/app.js">
+  </script>
+  <script defer="" src="./resources/JS/demo-config.js">
+  </script>
+  <script defer="" src="./resources/JS/demos.js">
+  </script>
+ </body>
 </html>

@@ -1,0 +1,257 @@
+/* ValoirTech — accessible interaction and evidence-based portfolio additions. */
+[hidden] {
+    display: none !important;
+}
+
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 3px solid #4285f4;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: fixed;
+    z-index: 2000;
+    top: .75rem;
+    left: .75rem;
+    padding: .75rem 1rem;
+    border-radius: .5rem;
+    background: var(--surface-strong);
+    color: var(--text);
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+main section[id], .project-card[id], #main-content {
+    scroll-margin-top: calc(var(--nav-height) + 1.5rem);
+}
+
+/* Keep content readable without JS; focused targets never remain transparent. */
+.fade-in {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .reveal-ready .fade-in:not(.visible):not(:focus-within):not(:target) {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+}
+
+.hero-copy h1 {
+    max-width: none;
+    font-size: clamp(2.6rem, 5vw, 4.4rem);
+    line-height: 1.08;
+}
+
+.hero-copy h1 span {
+    color: var(--text);
+    background: none;
+    font-size: .8em;
+}
+
+.hero-metrics > *, .projects-grid > *, .skills-grid > *, .engineering-grid > *, .process-grid > * {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.section-lead, .result-count, .form-note {
+    color: var(--muted);
+}
+
+.result-count {
+    margin-block: 0 1rem;
+    font-size: .92rem;
+}
+
+.filter-btn[aria-pressed="true"] {
+    border-color: var(--blue);
+    box-shadow: inset 0 0 0 1px var(--blue);
+}
+
+.skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: 1rem 0;
+    padding: 0;
+    list-style: none;
+}
+
+.skill-card h4 {
+    font-size: .9rem;
+    margin: 1rem 0 .35rem;
+}
+
+.evidence-links, .skill-results {
+    padding-left: 1.25rem;
+    margin: .5rem 0 0;
+}
+
+.evidence-links a, .skill-results a, .evidence-link, .legal-content a {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+    overflow-wrap: anywhere;
+}
+
+.evidence-links li, .skill-results li {
+    padding: .25rem 0;
+}
+
+.skill-explorer {
+    margin-top: 1.5rem;
+}
+
+.skill-explorer label {
+    display: block;
+    font-weight: 700;
+}
+
+.skill-explorer select {
+    display: block;
+    width: min(100%, 35rem);
+    min-height: 44px;
+    color: var(--text);
+    background: var(--surface-strong);
+    padding: .6rem .75rem;
+    border-radius: .6rem;
+    border: 1px solid var(--line);
+    margin: .5rem 0 1rem;
+}
+
+.skill-note {
+    margin-top: 1.5rem;
+    max-width: 76ch;
+}
+
+.engineering-grid, .process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.process-title {
+    margin-top: 3rem;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.process-grid {
+    list-style: none;
+    counter-reset: workflow;
+    padding: 0;
+}
+
+.process-grid li {
+    counter-increment: workflow;
+}
+
+.process-grid li::after {
+    content: 'STEP ' counter(workflow, decimal-leading-zero);
+    display: block;
+    color: var(--muted);
+    font-size: .8rem;
+    font-weight: 800;
+}
+
+.process-grid h4 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.portfolio-media img, .portfolio-case-logo img {
+    object-fit: contain;
+    background: var(--surface-strong);
+}
+
+.portfolio-case-logo img {
+    max-height: 300px;
+}
+
+.legal-content {
+    display: block;
+    max-width: 80ch;
+    overflow-wrap: anywhere;
+}
+
+/* Higher-contrast text over the light palette, keeping the brand gradients. */
+@media (prefers-color-scheme: light) {
+    .metric-badge { color: #17663a; }
+    .project-subtitle { color: #2159a3; }
+}
+
+@media (max-width: 1100px) {
+    .navigation-ready .menu-toggle { display: inline-grid; place-items: center; }
+    .navigation-ready .nav-panel {
+        position: absolute;
+        top: calc(100% + .8rem);
+        inset-inline: 1rem;
+        padding: 1rem;
+        border-radius: 24px;
+        background: var(--surface-strong);
+        border: 1px solid var(--line);
+        box-shadow: var(--shadow-card);
+        display: none;
+        max-height: 75vh;
+        overflow-y: auto;
+    }
+    .navigation-ready .nav-panel.open { display: block; }
+    .navigation-ready .nav-links, .navigation-ready .nav-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .navigation-ready .nav-links { gap: .2rem; margin-bottom: .8rem; }
+    .navigation-ready .nav-links a, .navigation-ready .nav-actions .btn {
+        display: block;
+        padding: .75rem 1rem;
+        text-align: center;
+    }
+    html:not(.navigation-ready) .site-nav { flex-wrap: wrap; }
+    html:not(.navigation-ready) .menu-toggle { display: none; }
+    html:not(.navigation-ready) .nav-panel {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        padding: .5rem;
+        background: transparent;
+        box-shadow: none;
+    }
+    html:not(.navigation-ready) .nav-links { flex-direction: row; flex-wrap: wrap; }
+    html:not(.navigation-ready) .nav-actions { flex-direction: row; flex-wrap: wrap; }
+    html:not(.navigation-ready) .site-header:has(.site-nav) { position: static; }
+    .engineering-grid, .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+    .skills-grid, .engineering-grid, .process-grid { grid-template-columns: minmax(0, 1fr); }
+    .project-actions .btn { white-space: normal; }
+    .hero-copy h1 { overflow-wrap: anywhere; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fade-in, .project-card:hover, .project-card:focus-within, .logo-tilt-card {
+        transform: none !important;
+        opacity: 1;
+    }
+}
+
+/* Retain the initial brand animation without indefinite ambient motion. */
+.orb, .hero-logo-wrap::before, .hero-logo, .logo-scan {
+    animation-duration: 4s;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .orb, .hero-logo-wrap::before, .hero-logo, .logo-scan {
+        animation: none !important;
+    }
+}

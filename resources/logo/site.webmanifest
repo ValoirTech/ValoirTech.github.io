@@ -1,8 +1,8 @@
 {
   "name": "ValoirTech Portfolio",
   "short_name": "ValoirTech",
-  "description": "ValoirTech portfolio for iOS, web, and full-stack development work.",
-  "start_url": "./",
+  "description": "ValoirTech mobile, web, desktop and data analytics portfolio.",
+  "start_url": "../../index.html",
   "display": "standalone",
   "background_color": "#070b14",
   "theme_color": "#0b1020",

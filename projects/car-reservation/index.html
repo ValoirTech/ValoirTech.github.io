@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="A sample car rental system with vehicle search, date-based availability, rental quotes and reservation management." name="description"/>
+  <title>
+   Car Reservation System | ValoirTech
+  </title>
+  <link href="../../resources/logo/favicon.ico" rel="icon"/>
+  <link href="../../resources/css/style.css" rel="stylesheet"/>
+  <link href="../../resources/css/demos.css" rel="stylesheet"/>
+  <script defer="" src="../../resources/JS/demo-config.js">
+  </script>
+  <script defer="" src="../../resources/JS/demos.js">
+  </script>
+  <link href="../../resources/css/standards.css" rel="stylesheet"/>
+ </head>
+ <body class="demo-page" data-project="car-reservation">
+  <a class="skip-link" href="#main-content">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <div class="container demo-nav">
+    <a aria-label="ValoirTech home" class="brand" href="../../index.html#home">
+     <picture class="brand-logo-frame">
+      <source media="(prefers-color-scheme: light)" srcset="../../resources/logo/valoirtech-icon-light-512.png"/>
+      <img alt="ValoirTech" class="brand-logo" src="../../resources/logo/valoirtech-icon-dark-512.png"/>
+     </picture>
+     <span class="brand-text">
+      Valoir
+      <span>
+       Tech
+      </span>
+     </span>
+    </a>
+    <a class="btn btn-secondary" href="../../index.html#projects">
+     ← All projects
+    </a>
+   </div>
+  </header>
+  <main class="container demo-main" id="main-content" tabindex="-1">
+   <section class="demo-intro">
+    <span class="eyebrow">
+     Full-stack web application · Project showcase
+    </span>
+    <h1>
+     Car Reservation System
+    </h1>
+    <p>
+     A sample car rental system with vehicle search, date-based availability, rental quotes and reservation management.
+    </p>
+    <div class="tags">
+     <span class="tag">
+      Python
+     </span>
+     <span class="tag">
+      Flask
+     </span>
+     <span class="tag">
+      REST API
+     </span>
+     <span class="tag">
+      Gunicorn
+     </span>
+     <span class="tag">
+      Podman
+     </span>
+    </div>
+   </section>
+   <section class="demo-panel" id="demo">
+    <div class="demo-section-heading">
+     <h2>
+      Explore the project
+     </h2>
+     <span class="demo-status" data-demo-status="" role="status">
+      Recording available
+     </span>
+    </div>
+    <figure class="demo-figure" data-demo-preview="" hidden="">
+     <img alt="Car Reservation System — frame from the recorded demonstration." src="../../resources/images/car-reservation-demo.jpg"/>
+     <figcaption>
+      Frame from the recorded application demonstration.
+     </figcaption>
+    </figure>
+    <div class="demo-actions">
+     <a class="btn btn-primary" data-live-link="" hidden="" rel="noopener noreferrer" target="_blank">
+      Launch live demo ↗
+     </a>
+     <a class="btn btn-secondary" data-video-link="" href="../../resources/videos/car-reservation.mp4" rel="noopener noreferrer" target="_blank">
+      Open video in new tab ↗
+     </a>
+     <a class="btn btn-secondary" href="#walkthrough">
+      Read walkthrough
+     </a>
+    </div>
+    <video aria-label="Car Reservation System recorded demonstration" class="demo-video" controls="" data-local-video="" playsinline="" poster="../../resources/images/car-reservation-demo.jpg" preload="none" src="../../resources/videos/car-reservation.mp4">
+     <p>
+      Your browser does not support embedded video.
+      <a href="../../resources/videos/car-reservation.mp4">
+       Open the recording
+      </a>
+      .
+     </p>
+    </video>
+    <p class="demo-muted" data-video-error="" hidden="">
+     Playback failed. Try the separate video link above or a different browser.
+    </p>
+    <p class="demo-muted" data-demo-message="">
+     This is a silent recorded demonstration, not a live interactive app. The walkthrough below describes the main features.
+    </p>
+   </section>
+   <section class="demo-panel" id="walkthrough">
+    <h2>
+     Demo walkthrough
+    </h2>
+    <p class="demo-muted">
+     Explore these features in the recording or during a future live demonstration.
+    </p>
+    <ol class="demo-steps">
+     <li>
+      Choose pickup and return dates and filter vehicles.
+     </li>
+     <li>
+      Review a quote and select a vehicle.
+     </li>
+     <li>
+      Create a fictional booking, then view or cancel it.
+     </li>
+    </ol>
+   </section>
+   <section class="demo-panel" id="details">
+    <h2>
+     Engineering highlights
+    </h2>
+    <div class="demo-details">
+     <article class="demo-detail">
+      <h3>
+       Backend
+      </h3>
+      <p>
+       Flask routes expose JSON endpoints for fleet availability and bookings.
+      </p>
+     </article>
+     <article class="demo-detail">
+      <h3>
+       Business logic
+      </h3>
+      <p>
+       Separate rental and billing services handle availability and pricing.
+      </p>
+     </article>
+     <article class="demo-detail">
+      <h3>
+       Data integrity
+      </h3>
+      <p>
+       Date validation and booking rules prevent invalid and overlapping reservations.
+      </p>
+     </article>
+    </div>
+   </section>
+   <section class="demo-panel">
+    <h2>
+     Availability and scope
+    </h2>
+    <p>
+     The supplied app is local-only, uses shared in-memory bookings and has unauthenticated booking endpoints. Before enabling a public demo, implement per-visitor isolation, fictional data, request limits and cleanup. Do not publish the current local-only server.
+    </p>
+    <p class="demo-muted">
+     Application source is not distributed through this portfolio.
+    </p>
+    <a class="btn btn-secondary" href="../../index.html#contact">
+     Request a demonstration
+    </a>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-grid">
+    <p class="footer-copy">
+     © 2026 ValoirTech. All Rights Reserved.
+     <a class="terms" href="../../Terms.html">
+      Terms and Conditions
+     </a>
+    </p>
+    <div class="footer-links">
+     <a href="../../index.html#projects">
+      Projects
+     </a>
+     <a href="../../index.html#contact">
+      Contact
+     </a>
+    </div>
+   </div>
+  </footer>
+ </body>
+</html>

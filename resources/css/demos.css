@@ -1,0 +1,177 @@
+/* Portfolio showcase additions — reuse existing theme variables and glass panels. */
+[hidden] {
+    display: none !important;
+}
+.demo-project-media img {
+    object-fit: contain;
+    background: #111b2c;
+}
+.demo-media-caption {
+    display: block;
+    padding: .55rem 1rem;
+    font-size: .78rem;
+    color: var(--muted);
+    background: var(--surface-strong);
+}
+.demo-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: var(--nav-height);
+}
+.demo-main {
+    max-width: 1020px;
+    padding-block: 3rem 5rem;
+    display: grid;
+    gap: 1.4rem;
+}
+.demo-intro {
+    padding: 1rem 0 1.2rem;
+}
+.demo-intro h1 {
+    font-size: clamp(2rem,5vw,3.6rem);
+    line-height: 1.1;
+    letter-spacing: -.045em;
+    margin: 1rem 0;
+}
+.demo-intro p {
+    max-width: 72ch;
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+.demo-panel {
+    background: var(--surface);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    padding: clamp(1rem,3vw,2rem);
+    box-shadow: var(--shadow-card);
+    backdrop-filter: blur(var(--blur-xl));
+    scroll-margin-top: calc(var(--nav-height) + 1rem);
+    min-width: 0;
+}
+.demo-panel h2 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.25rem,3vw,1.65rem);
+    letter-spacing: -.025em;
+}
+.demo-section-heading {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .75rem;
+}
+.demo-status {
+    color: var(--muted);
+    font-size: .85rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: .35rem .8rem;
+}
+.demo-figure {
+    margin: .25rem 0 1.4rem;
+}
+.demo-figure img {
+    width: 100%;
+    max-height: 680px;
+    object-fit: contain;
+    border-radius: var(--radius-sm);
+    background: #111b2c;
+}
+.demo-figure figcaption {
+    margin-top: .6rem;
+    color: var(--muted);
+    font-size: .85rem;
+}
+.demo-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+}
+.demo-muted {
+    color: var(--muted);
+    font-size: .92rem;
+}
+.demo-steps {
+    padding-left: 1.4rem;
+}
+.demo-steps li {
+    padding: .35rem 0 .35rem .25rem;
+}
+.demo-details {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 1rem;
+}
+.demo-detail {
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--chip-bg);
+}
+.demo-detail h3 {
+    margin: 0 0 .5rem;
+    font-size: 1.05rem;
+}
+.demo-detail p {
+    color: var(--muted);
+    margin: 0;
+}
+.demo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 1rem;
+}
+.demo-gallery figure {
+    margin: 0;
+}
+.demo-gallery img {
+    width: 100%;
+    max-height: 520px;
+    object-fit: contain;
+}
+@media (max-width:640px) {
+    .demo-main {
+        padding-block: 1.5rem 3rem;
+    }
+    .demo-details {
+        grid-template-columns: 1fr;
+    }
+    .demo-actions {
+        flex-direction: column;
+    }
+    .demo-gallery {
+        grid-template-columns: 1fr;
+    }
+    .demo-nav .btn {
+        padding: .6rem .9rem;
+        font-size: .85rem;
+    }
+}
+
+.demo-video {
+    width: 100%;
+    max-height: 680px;
+    background: #111b2c;
+    border-radius: var(--radius-sm);
+    margin-top: 1.25rem;
+}
+@media (max-width:640px) {
+    .project-actions .btn {
+        white-space: normal;
+        text-align: center;
+    }
+}
+
+/* Keep the original recording proportions; center portrait iOS videos. */
+.demo-video {
+    display: block;
+    margin-inline: auto;
+    object-fit: contain;
+}
+.demo-page[data-project="cookcademy"] .demo-video,
+.demo-page[data-project="scrum-sessions"] .demo-video {
+    max-width: 420px;
+    max-height: min(76vh, 820px);
+}
